@@ -1,0 +1,8 @@
+{
+  "model": "BAAI/bge-large-en-v1.5",
+  "normalized": true,
+  "count_after_chunk": 417,
+  "dim": 1024,
+  "max_chars": 2800,
+  "overlap_chars": 300
+}
